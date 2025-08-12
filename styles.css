@@ -9,6 +9,7 @@ header {
   background-color: #f4f9fc;
   padding: 3rem 2rem;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow-x: hidden; /* Evita scroll horizontal */
 }
 
 /* Contenedor en dos columnas */
@@ -622,3 +623,4 @@ footer .redes i {
     gap: 10px;
   }
 }
+
